@@ -16,13 +16,13 @@
 
 ---
 
-## About Me
+## 💫 About Me
 
-- 🇮🇩 Based in **Indonesia**, currently dealing with lots of code and tech stacks
-- ⌨️ Mostly **coding & building** across web, mobile, embedded, and Linux systems
-- 🔬 **Researching** in biomechanics, EMG signal processing, and applied ML / robotics
-- 🩺 Occasionally **lecturing** in medical and engineering domains
-- 🎮 Seldom **gaming** *(still looking for spare time for this...)*
+- :wave: :indonesia: :eu: :shipit: **Indonesian in the EU** — :fire: :fire: :fire: currently dealing with lots of code and tech stacks :ghost:
+- :feelsgood: :keyboard: :electron: Mostly **coding & building** across web, mobile, embedded, and Linux systems
+- :microscope: :mechanical_arm: **Researching** in biomechanics, EMG signal processing, and applied ML / robotics
+- :stethoscope: :medical_symbol: :zap: Occasionally **lecturing** in medical and engineering domains
+- :video_game: Seldom **gaming** *(I truly need spare time for this, please..)*
 
 ---
 
