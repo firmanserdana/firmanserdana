@@ -54,7 +54,7 @@ Cross-platform workflow tied together with **Tailscale** — from a quiet scroll
 
 | Role | OS & Environment | Hardware |
 | :--- | :--- | :--- |
-| **Linux Laptop** | Arch / Garuda · **niri** + Waybar + matugen | Minimal Wayland daily driver ([dotfiles](https://github.com/firmanserdana/fire-dotfiles)) |
+| **Linux Laptop** | **Garuda Linux** (zen) · **niri** + Waybar + matugen · Fish / Alacritty ([dotfiles](https://github.com/firmanserdana/fire-dotfiles)) | ThinkPad E14 Gen 5 · Ryzen 5 7530U · 40 GB RAM · Btrfs |
 | **Main Workstation** | Windows 11 + **WSL2 (Ubuntu 22.04 LTS)** · PowerShell 7 / Zsh | Legion T5 · i7-14700KF · RTX 4070 SUPER · 64 GB RAM · Triple 27″ 1440p |
 | **Linux Compute Tower** | **EndeavourOS Linux** · Zsh | Precision Tower 3620 · i7-6700 · RTX 3060 + Quadro K420 · 48 GB RAM |
 | **Mini Server / Node** | **EndeavourOS Linux (LTS)** · Zsh · Btrfs · Tailscale | Ryzen 7 5825U · 64 GB RAM |
