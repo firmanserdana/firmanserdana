@@ -48,17 +48,32 @@
 
 ---
 
-## Daily Setup
+## Daily Setup & Fleet
 
-Quiet, minimal scrolling-tiling Linux setup — less chrome, more space. Powered by **Garuda/Arch**, **niri**, **Waybar**, and **matugen** dynamic wallpaper palettes. See [**fire-dotfiles**](https://github.com/firmanserdana/fire-dotfiles) for configs.
+Cross-platform workflow tied together with **Tailscale** — from a quiet scrolling-tiling Linux laptop ([**fire-dotfiles**](https://github.com/firmanserdana/fire-dotfiles)) to GPU workstations, a mini homelab node, and Apple Silicon.
+
+| Role | OS & Environment | Hardware |
+| :--- | :--- | :--- |
+| **Linux Laptop** | Arch / Garuda · **niri** + Waybar + matugen | Minimal Wayland daily driver ([dotfiles](https://github.com/firmanserdana/fire-dotfiles)) |
+| **Main Workstation** | Windows 11 + **WSL2 (Ubuntu 22.04 LTS)** · PowerShell 7 / Zsh | Legion T5 · i7-14700KF · RTX 4070 SUPER · 64 GB RAM · Triple 27″ 1440p |
+| **Linux Compute Tower** | **EndeavourOS Linux** · Zsh | Precision Tower 3620 · i7-6700 · RTX 3060 + Quadro K420 · 48 GB RAM |
+| **Mini Server / Node** | **EndeavourOS Linux (LTS)** · Zsh · Btrfs · Tailscale | Ryzen 7 5825U · 64 GB RAM |
+| **macOS Laptop** | **macOS** | MacBook Pro (M1, 2021) · 16 GB / 512 GB |
 
 ![Arch Linux](https://img.shields.io/badge/Arch_Linux_(Garuda)-1793D1?style=flat-square&logo=archlinux&logoColor=white)
+![EndeavourOS](https://img.shields.io/badge/EndeavourOS-7F3FBF?style=flat-square&logo=endeavouros&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu_(WSL2)-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+![Windows 11](https://img.shields.io/badge/Windows_11-0078D4?style=flat-square)
+![macOS](https://img.shields.io/badge/macOS_(M1)-000000?style=flat-square&logo=apple&logoColor=white)
 ![Wayland](https://img.shields.io/badge/Wayland_(niri_%2B_Waybar_%2B_matugen)-FFBC00?style=flat-square&logo=wayland&logoColor=111111)
+![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white)
+![NVIDIA](https://img.shields.io/badge/CUDA_%2F_NVIDIA-76B900?style=flat-square&logo=nvidia&logoColor=white)
+![Zsh](https://img.shields.io/badge/Zsh-F15A24?style=flat-square&logo=zsh&logoColor=white)
 ![Fish Shell](https://img.shields.io/badge/Fish_Shell-4AAE47?style=flat-square&logo=fishshell&logoColor=white)
+![PowerShell 7](https://img.shields.io/badge/PowerShell_7-5391FE?style=flat-square)
 ![Starship](https://img.shields.io/badge/Starship-DD0B78?style=flat-square&logo=starship&logoColor=white)
 ![Alacritty](https://img.shields.io/badge/Alacritty-F46D01?style=flat-square&logo=alacritty&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111111)
 
 ---
 
