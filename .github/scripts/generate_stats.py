@@ -295,7 +295,7 @@ def render_header_svg(theme_name: str, username: str) -> str:
   <g>{"".join(dots)}</g>
   <text x="36" y="42" font-family="{FONT_MONO}" font-size="12.5" font-weight="500" fill="{t["accent"]}">@{escape(username)} · ID → EU</text>
   <text x="36" y="80" font-family="{FONT_SANS}" font-size="31" font-weight="700" fill="{t["text"]}" letter-spacing="-0.4">Firman Isma Serdana</text>
-  <text x="36" y="106" font-family="{FONT_SANS}" font-size="14" font-weight="400" fill="{t["muted"]}">Software Engineering · Research &amp; Biomechanics · Occasional Lecturing</text>
+  <text x="36" y="106" font-family="{FONT_SANS}" font-size="14" font-weight="400" fill="{t["muted"]}">Neuroengineering &amp; Neurotechnology · Software Engineering · Occasional Lecturing</text>
 </svg>
 '''
 

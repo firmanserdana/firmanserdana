@@ -19,9 +19,9 @@
 ## 💫 About Me
 
 - :wave: :indonesia: :eu: :shipit: **Indonesian in the EU** — :fire: :fire: :fire: currently dealing with lots of code and tech stacks :ghost:
-- :feelsgood: :keyboard: :electron: Mostly **coding & building** across web, mobile, embedded, and Linux systems
-- :microscope: :mechanical_arm: **Researching** in biomechanics, EMG signal processing, and applied ML / robotics
-- :stethoscope: :medical_symbol: :zap: Occasionally **lecturing** in medical and engineering domains
+- :feelsgood: :keyboard: :electron: Mostly **coding & building** across software engineering, embedded, and Linux systems
+- :microscope: :mechanical_arm: **Researching** in **neuroengineering, neuroscience, neuromodulation & neurotechnology** (BCIs, neuroprostheses, biosignal decoding & biorobotics)
+- :stethoscope: :medical_symbol: :zap: Occasionally **lecturing** in electrical engineering, biosignals & medical technology
 - :video_game: Seldom **gaming** *(I truly need spare time for this, please..)*
 
 ---
@@ -32,7 +32,7 @@
 | :--- | :--- | :--- |
 | [**BBDroid**](https://github.com/firmanserdana/BBDroid) | BB10-style experience layer for Android (Galaxy Note10 `d1`) | `Kotlin` |
 | [**fire-dotfiles**](https://github.com/firmanserdana/fire-dotfiles) | Quiet, minimal Arch/Garuda + niri + Waybar + matugen desktop setup | `Shell` |
-| [**EMG_Exo**](https://github.com/firmanserdana/EMG_Exo) & [**Regrasp_Project**](https://github.com/firmanserdana/Regrasp_Project) | Biomechanics, EMG control, and robotics research notebooks | `Python` / `Jupyter` |
+| [**EMG_Exo**](https://github.com/firmanserdana/EMG_Exo) & [**Regrasp_Project**](https://github.com/firmanserdana/Regrasp_Project) | Neuroengineering, EMG biosignal decoding & neuroprosthetic/exoskeleton control | `Python` / `Jupyter` |
 | [**research-assistant-paper-compiler**](https://github.com/firmanserdana/research-assistant-paper-compiler) | Automated academic paper workflow utilities | `Python` |
 
 ---
