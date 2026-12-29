@@ -9,7 +9,7 @@
 <br />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-fire.ai.id-0b1747?style=for-the-badge)](https://fire.ai.id)
-[![Literature Portal](https://img.shields.io/badge/Papers-papers.fire.ai.id-26367f?style=for-the-badge)](https://papers.fire.ai.id/)
+[![Reading List](https://img.shields.io/badge/Reading_List-papers.fire.ai.id-26367f?style=for-the-badge)](https://papers.fire.ai.id/)
 [![Curriculum Vitae](https://img.shields.io/badge/Curriculum_Vitae-181717?style=for-the-badge&logo=notion&logoColor=white)](https://fthecatrock.notion.site/)
 [![LinkedIn](https://img.shields.io/badge/in-LinkedIn-0A66C2?style=for-the-badge&labelColor=004182)](https://linkedin.com/in/firmaniserdana)
 [![Dotfiles](https://img.shields.io/badge/Dotfiles-niri_%2B_Waybar-1793D1?style=for-the-badge&logo=archlinux&logoColor=white)](https://github.com/firmanserdana/fire-dotfiles)
@@ -44,7 +44,7 @@
 | Project | Description | Focus |
 | :--- | :--- | :--- |
 | [**BBDroid**](https://github.com/firmanserdana/BBDroid) | BB10-style launcher for Android 12+ (Active Frames, unified Hub, Peek & gestures) | `Kotlin` |
-| [**Biorobotics Literature Monitor**](https://github.com/firmanserdana/research-assistant-paper-compiler) | Automated paper discovery, DOI checks & [searchable portal](https://papers.fire.ai.id/) | `Python` |
+| [**Biorobotics Literature Monitor**](https://github.com/firmanserdana/research-assistant-paper-compiler) | Compiled biorobotics reading list with automated paper discovery, DOI checks & [web portal](https://papers.fire.ai.id/) | `Python` |
 | [**MediaPipe Manual Correction**](https://github.com/firmanserdana/mediapipe_manual_correction) | Desktop tool for correcting hand landmarks in video | `Python` |
 | [**EMG_Exo**](https://github.com/firmanserdana/EMG_Exo) & [**Regrasp_Project**](https://github.com/firmanserdana/Regrasp_Project) | Neuroengineering, EMG biosignal decoding & soft hand exoskeleton control | `Python` / `Jupyter` |
 | [**fire-dotfiles**](https://github.com/firmanserdana/fire-dotfiles) | Quiet, minimal Arch/Garuda + niri + Waybar + matugen desktop setup | `Shell` |
