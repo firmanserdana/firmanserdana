@@ -293,9 +293,9 @@ def render_header_svg(theme_name: str, username: str) -> str:
   <rect x="0.75" y="0.75" width="858.5" height="130.5" rx="12" fill="{t["bg"]}" stroke="{t["border"]}" stroke-width="1.5"/>
   <rect x="0.75" y="20" width="4" height="92" rx="2" fill="{t["accent"]}"/>
   <g>{"".join(dots)}</g>
-  <text x="36" y="42" font-family="{FONT_MONO}" font-size="12.5" font-weight="500" fill="{t["accent"]}">@{escape(username)} · ID → EU</text>
+  <text x="36" y="42" font-family="{FONT_MONO}" font-size="12.5" font-weight="500" fill="{t["accent"]}">@{escape(username)} · fire.ai.id · ID → EU</text>
   <text x="36" y="80" font-family="{FONT_SANS}" font-size="31" font-weight="700" fill="{t["text"]}" letter-spacing="-0.4">Firman Isma Serdana</text>
-  <text x="36" y="106" font-family="{FONT_SANS}" font-size="14" font-weight="400" fill="{t["muted"]}">Neuroengineering &amp; Neurotechnology · Software Engineering · Occasional Lecturing</text>
+  <text x="36" y="106" font-family="{FONT_SANS}" font-size="14" font-weight="400" fill="{t["muted"]}">Neurotechnology Research (PhD, SSSA) · Software &amp; QA Engineering · Occasional Lecturing</text>
 </svg>
 '''
 
