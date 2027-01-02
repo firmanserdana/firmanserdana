@@ -44,6 +44,7 @@
 | Project | Description | Focus |
 | :--- | :--- | :--- |
 | [**BBDroid**](https://github.com/firmanserdana/BBDroid) | BB10-style launcher for Android 12+ (Active Frames, unified Hub, Peek & gestures) | `Kotlin` |
+| [**OLED Macro Pad**](https://github.com/firmanserdana/oled-macropad) | True-black AMOLED desk macro pad, Linux system monitor & hardware-backed phone fingerprint unlocker for hyprlock/niri | `Python` / `Kotlin` |
 | [**Biorobotics Literature Monitor**](https://github.com/firmanserdana/research-assistant-paper-compiler) | Compiled biorobotics reading list with automated paper discovery, DOI checks & [web portal](https://papers.fire.ai.id/) | `Python` |
 | [**MediaPipe Manual Correction**](https://github.com/firmanserdana/mediapipe_manual_correction) | Desktop tool for correcting hand landmarks in video | `Python` |
 | [**EMG_Exo**](https://github.com/firmanserdana/EMG_Exo) & [**Regrasp_Project**](https://github.com/firmanserdana/Regrasp_Project) | Neuroengineering, EMG biosignal decoding & soft hand exoskeleton control | `Python` / `Jupyter` |
